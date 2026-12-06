@@ -133,8 +133,8 @@ def event_model(polarized: bool = False) -> ld.Model:
             for wave, c, y in terms
             if wave.reflectivity is not None and wave.reflectivity.value == reflectivity
         ]
-        real_amplitude = sum((c * y.real() for c, y in rotated), ld.complex(0, 0))
-        imag_amplitude = sum((c * y.imag() for c, y in rotated), ld.complex(0, 0))
+        real_amplitude = sum((c * y.real for c, y in rotated), ld.complex(0, 0))
+        imag_amplitude = sum((c * y.imag for c, y in rotated), ld.complex(0, 0))
         intensity += (1 + reflectivity * P) * real_amplitude.norm_sqr()
         intensity += (1 - reflectivity * P) * imag_amplitude.norm_sqr()
     return ld.Model(intensity)

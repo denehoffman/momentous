@@ -29,7 +29,7 @@ def _quantum_numbers(L: LInput, M: MInput) -> tuple[ld.L, ld.M]:
         rank, projection = ld.L(L), ld.M(M)
     except (ld.LadduError, TypeError, ValueError) as error:
         raise ValueError(f"Invalid quantum numbers L={L!r}, M={M!r}") from error
-    if projection not in rank.projections():
+    if projection not in rank.projections:
         raise ValueError(f"M={projection} is not a projection of L={rank.value}")
     return rank, projection
 

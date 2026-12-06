@@ -18,7 +18,7 @@ classifiers = [
 ]
 dependencies = [
     "cvxpy>=1.7,<1.9",
-    "laddu>=0.26.0",
+    "laddu>=0.31.0",
     "numpy>=2.5.3",
     "scipy>=1.18.1",
 ]
