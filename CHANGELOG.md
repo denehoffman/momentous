@@ -8,6 +8,17 @@
 * Support paired truth intensity and reconstructed test coordinates, including nonsymmetric responses and truth-coordinate importance density. The reconstructed diagonal option is an approximation that requires closure validation and does not correct general angular or mass-bin migration.
 * Propagate signed hypotheses through physical-event numerator influences and retain independent generated exposure uncertainty and linked fixed-size covariance. Record policies, signed accepted counts/sums, event counts, exposure, and conditioning in serializable diagnostics.
 
+## [0.3.0](https://github.com/denehoffman/momentous/compare/v0.2.0...v0.3.0) (2026-12-14)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** require laddu 0.34.0
+
+### Miscellaneous Chores
+
+* **deps:** Require laddu 0.34.0 ([9dd8b4d](https://github.com/denehoffman/momentous/commit/9dd8b4d4a4ff1a26f325aa0f00f0a07c7f5c11c9))
+
 ## [0.2.0](https://github.com/denehoffman/momentous/compare/v0.1.2...v0.2.0) (2026-12-06)
 
 
