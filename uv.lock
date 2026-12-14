@@ -234,23 +234,23 @@ wheels = [
 
 [[package]]
 name = "laddu"
-version = "0.31.0"
+version = "0.34.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/18/6d/62f7ac4a7658cacde5ffb29cf8fa61dd94aefefaabbea055b729c704c3ff/laddu-0.31.0.tar.gz", hash = "sha256:a4982b026f6e922482fc421ff305d32e29e51f16bc992124d1d9b2c140d2defb", size = 1306967, upload-time = "2026-12-02T01:13:59.876Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/23/1e/775758c9698642d735fb7e25371f7175db7d460b22bc27364ef9569f5fe6/laddu-0.34.0.tar.gz", hash = "sha256:e91fc320645169b7da6b5e040ed9376d0b9eb527aa0cb9b842541b01cea75a28", size = 1456533, upload-time = "2026-12-14T03:16:30.153Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ed/6f/c172dad2b76ef6870990b28c86eb3232974a7b9d90781194042081734cd1/laddu-0.31.0-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:76afda1608334b3c5a84b8b488648cd28faa01856c3a19b76f377de53be18744", size = 11186600, upload-time = "2026-12-02T01:13:09.658Z" },
-    { url = "https://files.pythonhosted.org/packages/9a/85/2dc262f852e9d7552aed49992f40478657ca83073946179c441b2040ed4a/laddu-0.31.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:b615f8ad03ff1cd0a48d3af5d1a472149407fcc3e8c7fb62734852d34a8ecfd0", size = 9889384, upload-time = "2026-12-02T01:13:12.17Z" },
-    { url = "https://files.pythonhosted.org/packages/b3/7e/399d772792da3b3f7e69cb6ced306fd4775a766dbb6fd09c92f9e9fc6ce2/laddu-0.31.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:07cf163c66b93085f078d822f888219d9ab967f55bd5a76ece81b0cd00213ce9", size = 10805745, upload-time = "2026-12-02T01:13:14.269Z" },
-    { url = "https://files.pythonhosted.org/packages/1a/8c/34fc50474595f7a561bf34b0234a3a6a90eb0f285e5b1471e35a3d8518f5/laddu-0.31.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:8f47ea952f0b04003242fc385cea3098531e398f2acea6866be115f95f9093ca", size = 12062798, upload-time = "2026-12-02T01:13:16.668Z" },
-    { url = "https://files.pythonhosted.org/packages/f3/13/42fbde9b0f2125d3c052d5e24dfcdbfa8904e721d4f1e86a8cd9e62d66d1/laddu-0.31.0-cp311-abi3-win_amd64.whl", hash = "sha256:436d5999e2615c89c4085da5418e8ffe7fd461998932b35be5840f8e90ecff98", size = 12247479, upload-time = "2026-12-02T01:13:19.096Z" },
-    { url = "https://files.pythonhosted.org/packages/1d/6e/9eef5b9ddf5fd473e9f4c3eb2a805a992f255b12d885ac5097251877683c/laddu-0.31.0-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:b04eb77248f8e83c70a198bacccbf5c51bd4ed93bb31dfab979047d095335e23", size = 11231689, upload-time = "2026-12-02T01:13:21.365Z" },
-    { url = "https://files.pythonhosted.org/packages/93/33/2a1bb5ab0d8ae0f92545277ca3740005dee1af49264ce50313a04632be82/laddu-0.31.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:411a7d500d3c5954f69eda103982c2e399278b8277c28dd68ab834cd7f3ab40d", size = 9859424, upload-time = "2026-12-02T01:13:23.997Z" },
-    { url = "https://files.pythonhosted.org/packages/6a/8b/25a1823706b71769b540bd43d8c37a7fc2efbf9e106f043def4decce56ba/laddu-0.31.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1223cf02678793262c59b7f99b74cef8bf27aac36135bd9787af8c44050e5f3a", size = 10793430, upload-time = "2026-12-02T01:13:26.19Z" },
-    { url = "https://files.pythonhosted.org/packages/0c/2d/bc84f55fbda93178a00d846dc74aa064c4dcc21ce77892d4b531ac303422/laddu-0.31.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:47de3e90f242bb215e622512e18241b57cfe9c74a1a2bae389f9dd2f0867d02a", size = 12052705, upload-time = "2026-12-02T01:13:28.633Z" },
-    { url = "https://files.pythonhosted.org/packages/7b/09/f86db6a78a3f608b50b22de6cc82a00bb6081c7d262d34c65c1f72882f06/laddu-0.31.0-cp314-cp314t-win_amd64.whl", hash = "sha256:eca492ef653249f06dacf4f2c86f6d00d7e835982cdcdda4082f8e8c63d33d38", size = 12233062, upload-time = "2026-12-02T01:13:31.629Z" },
+    { url = "https://files.pythonhosted.org/packages/da/88/b47ed431dee76ec4190f4a828d66ecca3a67d54fa0a42afa5b68b5406cdd/laddu-0.34.0-cp311-abi3-macosx_10_12_x86_64.whl", hash = "sha256:3748027f418df5b238765bfb1188e25415834ae0ac8dd78771584b61960b572f", size = 11982956, upload-time = "2026-12-14T03:15:45.685Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/be/f50d28c86a84cd9d5b72e1fc0413d417c882beb257de8b419e4f39b9efc6/laddu-0.34.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:d9f0d0fd8ee65fac10f1d4427b38805666c7ce027912d0d321688f4f0b0d4893", size = 10589802, upload-time = "2026-12-14T03:15:48.148Z" },
+    { url = "https://files.pythonhosted.org/packages/11/7d/3c8de654a02bf173e6eaf66eacefba0e352bf353942bb2147a7f594786e9/laddu-0.34.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:d2595442935ee1ed5bbaa7b1548eb43b9e982ffc96281d622fc290afd28f3baa", size = 11509318, upload-time = "2026-12-14T03:15:50.681Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/f5/a276a90f0ef0402e655d15c0e781c11819d4b0024faf063d7bb50ef4e492/laddu-0.34.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c6d37296a69047f5c2a4d674be395e4fa32351d2576a0b8b2ae372216b978cf8", size = 12847266, upload-time = "2026-12-14T03:15:53.275Z" },
+    { url = "https://files.pythonhosted.org/packages/82/0c/35f9020fc1d5fd30b4663d1f05b43c836ec920dca77e842ee29c74c96f8c/laddu-0.34.0-cp311-abi3-win_amd64.whl", hash = "sha256:68956cf0ece39ccb58ea1ff5a53a63be3781339848b208e5d8cd28706d315dad", size = 13046698, upload-time = "2026-12-14T03:15:55.37Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/b9/f3dcf1bd2649952b5493bea0856742a76270fb5e5e897d6ba6bc66cfc36a/laddu-0.34.0-cp314-cp314t-macosx_10_12_x86_64.whl", hash = "sha256:3bb83bd86f66be9727412b3581931e3ca2ffcaff558dcfae9491ffa7074ba0ac", size = 12037997, upload-time = "2026-12-14T03:15:57.329Z" },
+    { url = "https://files.pythonhosted.org/packages/19/8c/98802e924e701f0b027b34e19127b452681f35a7af759780847359082977/laddu-0.34.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:456db990d1ac77522d1875a92905c9f691e5c497602be26cb1ccc9c217bde806", size = 10555594, upload-time = "2026-12-14T03:15:59.562Z" },
+    { url = "https://files.pythonhosted.org/packages/90/9c/32908379c9e45bfa722d50c9391f5c56cc83ef915cb320f3b2b579da7351/laddu-0.34.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:e63ba03d02139b1568222dc55be573fe35d0408430ac98289e3c650572700581", size = 11496337, upload-time = "2026-12-14T03:16:01.818Z" },
+    { url = "https://files.pythonhosted.org/packages/24/5b/5b3cef1f5117d372e10ee47270995fd4f14f88859ed94d90519af4642719/laddu-0.34.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1f462f7de6e7782a28f02c63ad366ac3837eb65b2aeccef35c5386ce19112d30", size = 12838017, upload-time = "2026-12-14T03:16:03.885Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/92/b3f282f06abe8e4c3f1d9a57442f06e3a3cf9bcb64a7353a2f3673e1b9f8/laddu-0.34.0-cp314-cp314t-win_amd64.whl", hash = "sha256:4dc6a14df7f6e3ba329058e62b54e586650db8555942a0617ab9dede0789b6f9", size = 13023242, upload-time = "2026-12-14T03:16:06.096Z" },
 ]
 
 [[package]]
@@ -390,7 +390,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "cvxpy", specifier = ">=1.7,<1.9" },
-    { name = "laddu", specifier = ">=0.31.0" },
+    { name = "laddu", specifier = ">=0.34.0" },
     { name = "numpy", specifier = ">=2.5.3" },
     { name = "scipy", specifier = ">=1.18.1" },
 ]
